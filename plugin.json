@@ -1,11 +1,11 @@
 {
   "name": "Picture in Picture",
-  "author": "Ross Squires",
+  "author": "Ross Squires (forked & updated by slifin)",
   "flags": [],
   "api_version": 1,
   "publish": {
-    "tags": ["web", "video", "pip", "movies", "tv"],
-    "description": "Watch your favorite stream while you game!",
-    "image": "https://raw.githubusercontent.com/rossimo/decky-pip/refs/heads/main/picture.jpg"
+    "tags": ["web", "video", "pip", "movies", "tv", "steam-machine"],
+    "description": "Watch your favorite stream while you game on Steam Deck or Steam Machine!",
+    "image": "https://raw.githubusercontent.com/slifin/decky-pip/refs/heads/main/picture.jpg"
   }
 }

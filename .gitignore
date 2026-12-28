@@ -55,3 +55,8 @@ out/*
 cli/
 cli/*
 cli/decky
+
+# Stryker mutation testing artifacts
+.stryker-tmp/
+reports/
+
